@@ -1,0 +1,2 @@
+H:/vifix4u/provider2/android/app/.cxx/RelWithDebInfo/2u5t464e/x86/CMakeFiles/edit_cache.dir
+H:/vifix4u/provider2/android/app/.cxx/RelWithDebInfo/2u5t464e/x86/CMakeFiles/rebuild_cache.dir

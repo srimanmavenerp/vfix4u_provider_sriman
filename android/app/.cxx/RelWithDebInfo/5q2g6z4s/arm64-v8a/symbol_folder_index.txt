@@ -1,0 +1,1 @@
+C:\maven\provider\provider\build\app\intermediates\cxx\RelWithDebInfo\5q2g6z4s\obj\arm64-v8a

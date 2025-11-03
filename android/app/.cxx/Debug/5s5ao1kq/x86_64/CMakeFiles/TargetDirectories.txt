@@ -1,0 +1,2 @@
+C:/Users/saifu/provider/provider/android/app/.cxx/Debug/5s5ao1kq/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/saifu/provider/provider/android/app/.cxx/Debug/5s5ao1kq/x86_64/CMakeFiles/rebuild_cache.dir

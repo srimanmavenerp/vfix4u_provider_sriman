@@ -1,0 +1,2 @@
+C:/maven/provider/provider/android/app/.cxx/Debug/5f2q5x4b/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/maven/provider/provider/android/app/.cxx/Debug/5f2q5x4b/armeabi-v7a/CMakeFiles/rebuild_cache.dir

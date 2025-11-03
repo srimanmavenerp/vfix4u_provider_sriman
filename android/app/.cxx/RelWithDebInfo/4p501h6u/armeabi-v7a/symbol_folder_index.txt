@@ -1,0 +1,1 @@
+C:\maven\newmaven\Vfix4u-Provider-main\build\app\intermediates\cxx\RelWithDebInfo\4p501h6u\obj\armeabi-v7a

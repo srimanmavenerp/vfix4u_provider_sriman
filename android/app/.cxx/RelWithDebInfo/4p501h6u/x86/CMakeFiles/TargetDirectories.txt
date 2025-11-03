@@ -1,0 +1,2 @@
+C:/maven/newmaven/Vfix4u-Provider-main/android/app/.cxx/RelWithDebInfo/4p501h6u/x86/CMakeFiles/edit_cache.dir
+C:/maven/newmaven/Vfix4u-Provider-main/android/app/.cxx/RelWithDebInfo/4p501h6u/x86/CMakeFiles/rebuild_cache.dir
